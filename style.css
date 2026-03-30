@@ -1,0 +1,71 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #0a0a0a; /* 깊은 먹색 */
+    color: #c4b59d; /* 바랜 한지 색 */
+    font-family: 'Nanum Myeongjo', serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.input-container {
+    text-align: center;
+    width: 80%;
+}
+
+h1 {
+    font-weight: 400;
+    letter-spacing: 5px;
+    margin-bottom: 60px;
+    opacity: 0.8;
+}
+
+.input-wrapper {
+    position: relative;
+    width: 300px;
+    margin: 0 auto;
+}
+
+input {
+    width: 100%;
+    background: transparent;
+    border: none;
+    color: #fff;
+    font-size: 1.5rem;
+    text-align: center;
+    padding: 10px 0;
+    outline: none;
+    font-family: 'Nanum Myeongjo', serif;
+}
+
+.line {
+    height: 1px;
+    background: #c4b59d;
+    width: 100%;
+    transition: 0.5s;
+    opacity: 0.5;
+}
+
+input:focus + .line {
+    opacity: 1;
+    box-shadow: 0 0 10px #c4b59d;
+}
+
+button {
+    margin-top: 50px;
+    background: transparent;
+    border: 1px solid #c4b59d;
+    color: #c4b59d;
+    padding: 10px 40px;
+    cursor: pointer;
+    font-family: 'Nanum Myeongjo', serif;
+    letter-spacing: 2px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #c4b59d;
+    color: #0a0a0a;
+}
